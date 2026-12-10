@@ -16,35 +16,35 @@
     ],
     [
       0,
-      "Let's start with MIT News. The headline is: A better way to identify unknown molecules."
+      "Let's start with The Decoder. The headline is: Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started."
     ],
     [
       1,
-      "According to the publisher's excerpt, The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring."
+      "According to the publisher's excerpt, A new Anthropic study finds that problematic AI behavior emerges as early as pretraining. For example, the company's internal Model…"
     ],
     [
       0,
-      "That brings us to TechCrunch AI, which has this headline: Elon Musk’s Tesla-SpaceX mega-merger was never going to add up."
+      "That brings us to TechCrunch AI, which has this headline: AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z."
     ],
     [
       1,
-      "According to the publisher's excerpt, A whole list of reasons killed the merger. Even so, these companies will continue to get closer."
+      "According to the publisher's excerpt, Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the…"
     ],
     [
       0,
-      "Next up, Artificial Lawyer reports: Legal AI Has Won the Inhouse Battle – Survey."
+      "Next up, Artificial Lawyer reports: Proskauer Joins AI-Enabled Services Trend."
     ],
     [
       1,
-      "According to the publisher's excerpt, While inhouse lawyers were once sceptical about AI, or simply didn’t deploy tools that used the technology, a new survey…"
+      "According to the publisher's excerpt, The list of law firms now developing AI-enabled special modules or productised service lines is growing rapidly, with Proskauer joining…"
     ],
     [
       0,
-      "And our fourth story is from TechCrunch Startups: Uber backs Brazil’s newest unicorn Mottu in $125M deal."
+      "And our fourth story is from Wired: An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing."
     ],
     [
       1,
-      "According to the publisher's excerpt, The Uber-led deal values Brazilian motorcycle rental startup Mottu at $1.2 billion."
+      "According to the publisher's excerpt, Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to…"
     ],
     [
       0,
@@ -55,7 +55,7 @@
       "Exactly. And look into means investigate further. Follow the original reporting for context. See you in the next edition."
     ]
   ],
-  "audioUrl": "audio/today.mp3?v=20261209110521",
-  "publishedAt": "2026-12-09T11:05:21.414633+00:00",
+  "audioUrl": "audio/today.mp3?v=20261210110025",
+  "publishedAt": "2026-12-10T11:00:25.318958+00:00",
   "note": "AI voices reading a conservative two-host script grounded only in publisher feed excerpts. Full article claims were not independently verified."
 }
