@@ -16,7 +16,15 @@
     ],
     [
       0,
-      "Let's start with Crunchbase News. The headline is: The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup."
+      "Let's start with The Decoder. The headline is: OpenAI shows the AI self-optimization potential Anthropic warned about."
+    ],
+    [
+      1,
+      "According to the publisher's excerpt, In 28 hours, OpenAI's models wrote inference code for Etched chips whose architecture wasn't in their training data. For a…"
+    ],
+    [
+      0,
+      "That brings us to Crunchbase News, which has this headline: The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup."
     ],
     [
       1,
@@ -24,27 +32,19 @@
     ],
     [
       0,
-      "That brings us to Ars Technica, which has this headline: OpenAI reportedly delays smart speaker as it mulls potential business use."
+      "Next up, Google News · Anthropic reports: A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision' - Business Insider."
     ],
     [
       1,
-      "According to the publisher's excerpt, OpenAI canceled plans to unveil the gadget this year."
+      "According to the publisher's excerpt, A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision' Business Insider"
     ],
     [
       0,
-      "Next up, TechCrunch Startups reports: Mercor acknowledges customers paused projects after security incident."
+      "And our fourth story is from TechCrunch Startups: Mercor acknowledges customers paused projects after security incident."
     ],
     [
       1,
       "According to the publisher's excerpt, The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor…"
-    ],
-    [
-      0,
-      "And our fourth story is from The Decoder: OpenAI launches Skydive to let ChatGPT control computers via live video."
-    ],
-    [
-      1,
-      "According to the publisher's excerpt, With Skydive, OpenAI is bringing much faster computer control to the ChatGPT macOS and Windows apps. Instead of working from…"
     ],
     [
       0,
@@ -55,7 +55,7 @@
       "Exactly. And look into means investigate further. Follow the original reporting for context. See you in the next edition."
     ]
   ],
-  "audioUrl": "audio/today.mp3?v=20261219150410",
-  "publishedAt": "2026-12-19T15:04:10.250626+00:00",
+  "audioUrl": "audio/today.mp3?v=20261220152000",
+  "publishedAt": "2026-12-20T15:20:00.289183+00:00",
   "note": "AI voices reading a conservative two-host script grounded only in publisher feed excerpts. Full article claims were not independently verified."
 }
